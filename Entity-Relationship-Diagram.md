@@ -1,1 +1,1 @@
-![ERD](https://drive.google.com/open?id=1hwFd62U9BXcMd0SdCzA4FKil4Iww2Tt2)
+![ERD](http://prntscr.com/rfwmzq)
