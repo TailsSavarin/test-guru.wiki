@@ -1,1 +1,1 @@
-![ERD](http://prntscr.com/rfwmzq)
+![](https://prnt.sc/rfwmzq)
